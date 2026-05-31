@@ -1,0 +1,25 @@
+# The Shattered Reach: World Overview
+
+The Shattered Reach is a dark fantasy world born from tragedy. Five centuries ago, a cataclysmic event known as The Sundering tore the once-united continent of Eldoria into fractured city-states, leaving behind a landscape scarred by unstable magic and perpetual conflict.
+
+## The Sundering
+The Sundering was triggered by the reckless experimentation of ancient mages who sought to harness the raw power of the primordial ley lines. Their hubris unleashed a wave of chaotic magic that shattered mountains, raised new lands from the sea, and infused the world with unpredictable arcane energies. Cities were split apart, populations decimated, and the very fabric of reality became frayed.
+
+## Society and Magic
+Magic in the Shattered Reach is both a blessing and a curse. While it enables wondrous feats, it is inherently unstable - spells can backfire spectacularly, summon unintended entities, or create "echo events" that replay fragments of the past. Common folk view magic with suspicion and fear, leading to the persecution of spellcasters in many regions.
+
+## Major City-States
+- **Valdris**: A militaristic stronghold built on the ruins of the old capital. Ruled by a council of generals, it emphasizes discipline, honor, and martial prowess. The city's walls are lined with the bones of defeated invaders.
+
+- **Morghast**: Known as the City of the Dead, Morghast is governed by the Pale Assembly, a council of necromancers who view undeath as a practical solution to the labor shortages and population decline following The Sundering. The city is a labyrinth of mausoleums and workshops where the living and undead coexist in uneasy harmony.
+
+- **Caelvorn**: A thriving merchant republic that presents a facade of prosperity and democracy. Beneath the surface, corruption festers as powerful guilds manipulate trade and politics for personal gain. The city's docks are always busy, but whispers of smuggling and intrigue are constant.
+
+## Geography
+The Shattered Reach is defined by its fractured landscape:
+- **The Ashen Wastes**: Barren deserts between the city-states, haunted by sandstorms that carry echoes of The Sundering.
+- **The Mirewood**: A dense, fog-shrouded forest where ancient magic has twisted the flora and fauna into monstrous forms.
+- **The Sundered Sea**: A vast ocean dotted with floating islands that drift unpredictably, home to sky pirates and exiled mages.
+
+## Tone and Themes
+The world is one of moral ambiguity and political intrigue. Heroes and villains are often indistinguishable, and the line between right and wrong is blurred by necessity and survival. Alliances shift like the tides, and trust is a rare commodity in this shattered land.

@@ -1,0 +1,17 @@
+# House Rules for The Shattered Reach Campaign
+
+## Critical Hits
+On a natural 20 attack roll, maximize the damage of the first damage die, then roll all remaining dice normally. For example, a longsword (1d8 slashing) crit would deal 8 + 1d8 slashing damage.
+
+## Flanking
+Flanking grants +2 to attack rolls instead of advantage. This prevents stacking with other advantage sources like spells or feats.
+
+## Death Saves
+- On a natural 1, it counts as two failures.
+- On a natural 20, the character regains 1 hit point in addition to succeeding the save.
+
+## Inspiration
+Players can spend inspiration before or after rolling any single die (attack, damage, save, check, etc.), keeping the new result even if it's worse.
+
+## Long Rests in the Wild
+Taking a long rest in the wilderness requires a successful DC 12 Survival check. On a failure, the party only recovers half their hit dice (round down).

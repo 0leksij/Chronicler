@@ -1,0 +1,47 @@
+# Factions of the Shattered Reach
+
+## The Crimson Veil
+A sophisticated network of thieves, spies, and assassins that has evolved from a simple guild into a shadow government. Operating primarily out of Caelvorn, they control much of the city's underworld and have infiltrated every level of society.
+
+**Leader**: The Masked Duchess (true identity unknown)
+
+**Goals**: Destabilize Valdris to seize control of vital trade routes, ultimately establishing Caelvorn as the dominant power in the Reach.
+
+**Methods**: Espionage, assassination, smuggling, and political manipulation. They have informants in every major inn and tavern.
+
+**Symbol**: A crimson veil draped over a silver dagger.
+
+## The Iron Covenant
+A faction of military hardliners within Valdris who believe that only through conquest can the Shattered Reach be reunified and made strong again.
+
+**Leader**: General Harken Voss, a scarred veteran of countless battles.
+
+**Goals**: Conquer the other city-states and forge a new empire under Valdris's banner.
+
+**Methods**: Military campaigns, propaganda, and alliances with mercenary companies.
+
+**Symbol**: A crossed sword and hammer over a shield.
+
+## The Pale Assembly
+The ruling council of necromancers in Morghast. They are not inherently evil but pragmatic, viewing undeath as a solution to the chronic labor shortages and population decline following The Sundering.
+
+**Leader**: Archon Thessaly Mourne
+
+**Goals**: Maintain stability in Morghast, advance necromantic research, and protect the city from external threats.
+
+**Methods**: Necromantic rituals, undead armies, and diplomatic negotiations.
+
+**Symbol**: A skeletal hand holding a crystal orb.
+
+## The Ember Wardens
+A secretive order of magic-users dedicated to preserving and containing the dangerous artifacts created during The Sundering.
+
+**Leader**: Unknown (they operate as a collective)
+
+**Goals**: Prevent another Sundering by securing dangerous magical items and studying the nature of unstable magic.
+
+**Methods**: Exploration, artifact recovery, and magical research. They remain neutral in political conflicts.
+
+**Symbol**: A flame encased in crystal.
+
+**Headquarters**: Hidden enclaves in the Mirewood.
